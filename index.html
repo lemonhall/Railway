@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D 极速火车 - 贪吃蛇版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <div id="ui-layer">
+        <div id="score-board">分数: <span id="score">0</span></div>
+        <div id="start-screen">
+            <h1>🚂 3D 极速火车</h1>
+            <p>使用方向键或 WASD 控制火车转向</p>
+            <p>收集 <span style="color: #ffcc00; font-weight: bold;">金色能量块</span> 增加车厢</p>
+            <p>不要撞到墙壁或自己的车身！</p>
+            <button id="start-btn">开始游戏</button>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <h1>💥 游戏结束!</h1>
+            <p>最终得分: <span id="final-score">0</span></p>
+            <button id="restart-btn">再玩一次</button>
+        </div>
+    </div>
+
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
